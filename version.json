@@ -1,0 +1,10 @@
+{
+  "versionCode": 165,
+  "versionName": "1.0.1",
+  "downloadUrl": "https://github.com/AliTuama-H/Alwan-Plus/releases",
+  "forceUpdate": false,
+  "changelog": {
+    "ar": "تحسين الأداء وإصلاح الأخطاء",
+    "en": "Performance improvements and bug fixes"
+  }
+}
