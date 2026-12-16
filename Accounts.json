@@ -1,1 +1,58 @@
+{
+  "version": 1,
+  "accounts": [
+    {
+      "name": "Telegram",
+      "handle": "@AlwanPls",
+      "url": "https://t.me/AlwanPls",
+      "icon": "telegram",
+      "color": "#48BBFF",
+      "invitationPosition": 1,
+      "aboutPosition": 2,
+      "iconSize": 24,
+      "iconSide": "left",
+      "backgroundPercent": 11,
+      "enabled": true
+    },
+    {
+      "name": "Instagram",
+      "handle": "@e.1mw",
+      "url": "https://www.instagram.com/e.1mw",
+      "icon": "instagram",
+      "color": "#FF6699",
+      "invitationPosition": 2,
+      "aboutPosition": 1,
+      "iconSize": 24,
+      "iconSide": "left",
+      "backgroundPercent": 11,
+      "enabled": true
+    },
+    {
+      "name": "TikTok",
+      "handle": "@p306k",
+      "url": "https://www.tiktok.com/@p306k?_r=1&_t=ZS-9CGZMicitRX",
+      "icon": "tiktok",
+      "color": "#25F4EE",
+      "invitationPosition": 3,
+      "aboutPosition": 3,
+      "iconSize": 24,
+      "iconSide": "left",
+      "backgroundPercent": 11,
+      "enabled": true
+    },
+    {
+      "name": "Alwan+",
+      "handle": "Website",
+      "url": "https://alwansan.github.io/testpage/",
+      "icon": "globe",
+      "color": "#80E9A1",
+      "invitationPosition": 4,
+      "aboutPosition": 4,
+      "iconSize": 24,
+      "iconSide": "left",
+      "backgroundPercent": 11,
+      "enabled": true
+    }
+  ]
+}
 
