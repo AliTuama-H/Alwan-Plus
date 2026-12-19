@@ -10,11 +10,11 @@
         "en": "Universal APK and featured title logos"
       },
       "downloads": {
-        "arm64-v8a": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-arm64-v8a.apk",
-        "armeabi-v7a": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-armeabi-v7a.apk",
-        "x86": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-x86.apk",
-        "x86_64": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-x86_64.apk",
-        "universal": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-universal.apk"
+        "arm64-v8a": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-arm64-v8a.apk",
+        "armeabi-v7a": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-armeabi-v7a.apk",
+        "x86": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-x86.apk",
+        "x86_64": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-x86_64.apk",
+        "universal": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-universal.apk"
       }
     },
     "android_tv": {
@@ -26,11 +26,11 @@
         "en": "Universal TV APK, improved remote navigation and Arabic sidebar"
       },
       "downloads": {
-        "arm64-v8a": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-arm64-v8a.apk",
-        "armeabi-v7a": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-armeabi-v7a.apk",
-        "x86": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-x86.apk",
-        "x86_64": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-x86_64.apk",
-        "universal": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-universal.apk"
+        "arm64-v8a": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-arm64-v8a.apk",
+        "armeabi-v7a": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-armeabi-v7a.apk",
+        "x86": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-x86.apk",
+        "x86_64": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-x86_64.apk",
+        "universal": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-TV-1.0.6-177-universal.apk"
       }
     },
     "windows": {
@@ -42,7 +42,7 @@
         "en": "Improved keyboard navigation and Arabic sidebar placement"
       },
       "downloads": {
-        "x86_64": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-windows-x86_64.msi"
+        "x86_64": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-windows-x86_64.msi"
       }
     },
     "linux": {
@@ -54,8 +54,8 @@
         "en": "Improved keyboard navigation and Arabic sidebar placement"
       },
       "downloads": {
-        "arm64": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-linux-arm64.deb",
-        "x86_64": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-linux-x86_64.deb"
+        "arm64": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-linux-arm64.deb",
+        "x86_64": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-linux-x86_64.deb"
       }
     },
     "macos": {
@@ -67,8 +67,8 @@
         "en": "Improved keyboard navigation and Arabic sidebar placement"
       },
       "downloads": {
-        "arm64": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-macos-arm64.dmg",
-        "x86_64": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-macos-x86_64.dmg"
+        "arm64": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-macos-arm64.dmg",
+        "x86_64": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-macos-x86_64.dmg"
       }
     },
     "ios": {
@@ -80,7 +80,7 @@
         "en": "Featured title logos and independent iPhone and iPad updates"
       },
       "downloads": {
-        "arm64": "https://github.com/alwansan/CN/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-unsigned-ios-arm64.ipa"
+        "arm64": "https://github.com/AliTuama-H/Alwan-Plus/releases/download/alwan-plus-1.0.6-177/Alwan-Plus-1.0.6-177-unsigned-ios-arm64.ipa"
       }
     }
   }
